@@ -1,15 +1,23 @@
-# 💫 About Me:
-Hi, I’m Hasnain Hamza — Aspiring AI Engineer & Software Engineering Student passionate about Artificial Intelligence and Innovation.<br><br>👨‍💻 I’m currently working on building strong programming foundations in C++/Python and exploring Artificial Intelligence.<br><br>🤝 I’m looking to collaborate on beginner-friendly AI projects, Python tools, and open-source repositories.<br><br>🧠 I’m looking for help with deep learning architectures, RAG pipelines, and deploying real-world AI solutions.<br><br>🌱 I’m currently learning Python, Machine Learning, Deep Learning, and Data Science.<br><br>💬 Ask me about Python, AI fundamentals, Data Structures, or my journey into AI Engineering.<br><br>⚡ Fun fact: Dreaming big, coding every day, and working toward building the future with AI! 
+# Hi, I'm Hasnain Hamza 👋
 
+Aspiring **AI Engineer** from Peshawar, Pakistan — BS Computer Science student at UET Peshawar, building practical AI applications with Python.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=hasnain-hamza&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=hasnain-hamza&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=hasnain-hamza&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🚀 Featured Project
+### [Grounded RAG Knowledge Assistant](https://github.com/hasnain-hamza/grounded-rag-knowledge-assistant)
+A RAG system that answers questions **only from uploaded documents**, cites every claim, and refuses when evidence is weak instead of hallucinating.
+- Document ingestion (txt / Markdown / PDF) with sentence-aware chunking
+- Hybrid TF-IDF retrieval + relevance-threshold guardrail
+- Agent tools: search, summarize, list documents
+- Retrieval evaluation (precision@k, recall@k, MRR) · 23 automated tests
+- FastAPI · Docker · GitHub Actions CI
 
----
-[![](https://komarev.com/ghpvc/?username=hasnain-hamza&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🛠️ Tech Stack
+Python · Machine Learning · Deep Learning · Generative AI · LLMs · RAG · LangChain · Transformers · FastAPI · Flask · scikit-learn · SQL · Git & GitHub
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🎓 Certifications
+22 certificates including 13 IBM courses on Python, Machine Learning, Deep Learning, Generative AI, LLM fine-tuning, RAG and LangChain, plus Google, AWS and Anthropic credentials.
+
+## 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/hasnain-hamza-7542483b0/
+
+> Currently focused on building deployed AI projects and preparing for a paid AI internship in summer 2027.
