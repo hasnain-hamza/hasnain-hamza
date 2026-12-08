@@ -4,6 +4,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hasnain%20Hamza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasnain-hamza-7542483b0/)
 [![GitHub](https://img.shields.io/badge/GitHub-hasnain--hamza-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hasnain-hamza)
+![Profile views](https://komarev.com/ghpvc/?username=hasnain-hamza&label=Profile%20views&color=0e75b6&style=flat)
 
 I am a Computer Science undergraduate at **UET Peshawar** building toward AI Engineering by combining **Python, machine learning, generative AI, RAG, and practical software projects**.
 
@@ -24,10 +25,12 @@ My current portfolio focuses on turning AI concepts into working applications: d
 
 ## Technical Toolkit
 
+![Skill Icons](https://skillicons.dev/icons?i=python,fastapi,flask,sklearn,pandas,docker,git,github&theme=dark)
+
 ### AI & Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge)
@@ -46,22 +49,23 @@ My current portfolio focuses on turning AI concepts into working applications: d
 
 ## Certifications
 
-22 certificates, including 13 IBM courses covering Python, Machine Learning, Deep Learning, Generative AI, LLM fine-tuning, RAG and LangChain — plus Google, AWS, and Anthropic credentials.
+22 certificates, including 13 IBM courses covering Python, Machine Learning, Deep Learning, Generative AI, and LLM application development with LangChain — plus a Kaggle Python course and an ML Specialization.
 
 ## Next Portfolio Builds
 
 My next goal is to convert learning into stronger AI portfolio evidence:
 
-- A deployed machine learning application with a documented model, metrics, and live API.
-- A dense-embedding RAG upgrade with semantic search and reranking.
-- An AI agent project with tool use, memory, and evaluation.
-- More tested, documented projects on the road to a paid AI internship in summer 2027.
+- Public ML deployment project with model evaluation and documentation.
+- Deployed LangChain or RAG project with README screenshots, architecture, and demo links.
+- End-to-end Python API project with tests and GitHub Actions.
+- More open-source contributions and technical writing around applied AI.
 
 ## GitHub Analytics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hasnain-hamza&layout=compact&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com/?user=hasnain-hamza&theme=tokyonight&hide_border=true)
 
-## Connect
-
-- LinkedIn: [Hasnain Hamza](https://www.linkedin.com/in/hasnain-hamza-7542483b0/)
-- GitHub: [hasnain-hamza](https://github.com/hasnain-hamza)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasnain-hamza/hasnain-hamza/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hasnain-hamza/hasnain-hamza/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/hasnain-hamza/hasnain-hamza/output/github-snake.svg" />
+</picture>
